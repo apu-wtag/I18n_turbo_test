@@ -1,0 +1,43 @@
+bn:
+  global:
+    app_title: "I18n ডেমো অ্যাপ"
+    forms:
+      messages:
+        errors:
+          one: "একটি ত্রুটি ফর্মটি সংরক্ষণ করা থেকে বিরত রেখেছে:"
+          other: "%{count} টি ত্রুটি ফর্মটি সংরক্ষণ করা থেকে বিরত রেখেছে:"
+  articles:
+    index:
+      title: "নিবন্ধসমূহ"
+      new_article: "নতুন নিবন্ধ"
+      show_ths_article: "নিবন্ধটি দেখুন"
+    show:
+      edit: "এই নিবন্ধটি সম্পাদনা করুন"
+      destroy: "এই নিবন্ধটি মুছে ফেলুন"
+      back: "নিবন্ধ তালিকায় ফিরে যান"
+      title: "শিরোনাম: "
+      body: "বিষয়বস্তু: "
+    form:
+      back: "নিবন্ধ তালিকায় ফিরে যান"
+    found_articles:
+      one: "১টি নিবন্ধ পাওয়া গেছে"
+      other: "%{count}টি নিবন্ধ পাওয়া গেছে"
+    new:
+      title: "নতুন নিবন্ধ তৈরি করুন"
+      edit:
+        title: "নিবন্ধ সম্পাদনা করুন"
+  activerecord:
+    models:
+      article: "নিবন্ধ"
+    attributes:
+      article:
+        title: "শিরোনাম"
+        body: "বিষয়বস্তু"
+        created_at: "তৈরির সময়"
+  date:
+    formats:
+      long: "%d %B, %Y" # ১১ আগস্ট, ২০২৫
+
+    # Add translations for month names for the 'long' format to work
+#    month_names: [ ~, জানুয়ারি, ফেব্রুয়ারি, মার্চ, এপ্রিল, মে, জুন, জুলাই, আগস্ট, সেপ্টেম্বর, অক্টোবর, নভেম্বর, ডিসেম্বর ]
+#    abbr_month_names: [ ~, জানু, ফেব্রু, মার্চ, এপ্রিল, মে, জুন, জুলাই, আগস্ট, সেপ্ট, অক্টো, নভে, ডিসে ]

@@ -1,0 +1,17 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Articles" %>
+
+<h1><%= t(".title") %></h1>
+<p><%= t("articles.found_articles",count: @articles.count) %></p>
+
+<div id="articles">
+  <% @articles.each do |article| %>
+    <%= render article %>
+    <p>
+      <%= link_to t("articles.index.show_ths_article"), article, data: { turbo_frame: "_top" } %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to t("articles.index.new_article"), new_article_path, data: { turbo_frame: "_top" } %>

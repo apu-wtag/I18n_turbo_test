@@ -1,0 +1,13 @@
+<% content_for :title, "Editing article" %>
+
+<h1><%= t(".title") %></h1>
+
+<%= render "form", article: @article %>
+
+<br>
+
+<div>
+  <%= link_to t('articles.index.show_ths_article', default: "Show this article"), @article, data: { turbo_frame: "_top" } %> |
+  <%= link_to t('articles.form.back'), articles_path , data: { turbo_frame: "_top" }%>
+</div>
+

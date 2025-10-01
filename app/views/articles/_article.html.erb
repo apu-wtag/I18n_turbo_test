@@ -1,0 +1,17 @@
+<div id="<%= dom_id article %>" style="padding: 1rem; border: 1px solid #ddd; margin-bottom: 1rem;">
+  <p>
+    <strong><%= t("articles.show.title") %></strong>
+    <%= article.title %>
+  </p>
+
+  <p>
+    <strong><%= t("articles.show.body") %></strong>
+    <%= article.body %>
+  </p>
+  <p>
+    <strong><%= Article.human_attribute_name(:created_at) %>:</strong>
+    <%= l(article.created_at, format: :long) %>
+  </p>
+
+
+</div>

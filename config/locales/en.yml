@@ -1,0 +1,41 @@
+# config/locales/en.yml
+en:
+  global:
+    app_title: "I18n Demo App"
+    forms:
+      messages:
+        errors:
+          one: "One error prohibited the form from being saved:"
+          other: "%{count} errors prohibited the form from being saved:"
+  articles:
+    index:
+      title: "Articles"
+      new_article: "New article"
+      show_ths_article: "Show this article"
+    show:
+      edit: "Edit this article"
+      destroy: "Destroy this article"
+      back: "Back to articles"
+      title: "Title: "
+      body: "Body: "
+    form:
+      back: "Back to articles"
+    found_articles:
+      one: "Found 1 article"
+      other: "Found %{count} articles"
+    new:
+      title: "New Article"
+    edit:
+      title: "Editing Article"
+  activerecord:
+    models:
+      article: "Article"
+    attributes:
+      article:
+        title: "Title"
+        body: "Body"
+        created_at: "Created at"
+
+  date:
+    formats:
+      long: "%B %d, %Y" # August 11, 2025
